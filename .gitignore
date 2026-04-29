@@ -1,0 +1,4 @@
+data/station_csvs
+figs/
+kmeans_centroids.csv
+lsh_timing_results.csv
